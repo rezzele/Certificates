@@ -1,4 +1,4 @@
 # My Certificates
 
 ## C++ Certificate
-![C++ Certificate](cpp-certificate.png)
+![C++ Certificate](CodeChum Certificate.pdf)
